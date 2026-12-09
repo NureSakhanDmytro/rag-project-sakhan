@@ -1,0 +1,952 @@
+{
+ "metrics": {
+  "n": 31,
+  "n_simple": 20,
+  "n_complex": 7,
+  "n_negative": 4,
+  "recall@5_hybrid": 1.0,
+  "recall@5_dense": 1.0,
+  "recall@5_hybrid_complex": 1.0,
+  "coverage@5_hybrid_complex": 0.752,
+  "valid_citation_share": 0.84,
+  "grounded_citation_share": 1.0,
+  "correct_refusals": 1.0,
+  "false_refusals": 0.074,
+  "answer_correct_simple": 0.55,
+  "answer_correct_complex": 0.286,
+  "retries": 12,
+  "minutes": 1.0
+ },
+ "rows": [
+  {
+   "id": "q01",
+   "type": "simple",
+   "query": "How often do large language models invent false legal facts, and does it vary across courts and jurisdictions?",
+   "status": "refused",
+   "answer": "The provided abstracts do not contain enough information to answer this question.",
+   "cited": [],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.01301#0",
+    "2402.19103#0",
+    "2402.04335#0",
+    "2401.17897#0",
+    "2402.19170#0"
+   ],
+   "dense_top5": [
+    "2401.01301#0",
+    "2402.14268#0",
+    "2402.12147#0",
+    "2402.08467#0",
+    "2402.11782#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": null,
+   "correct": false
+  },
+  {
+   "id": "q02",
+   "type": "simple",
+   "query": "Is there a benchmark with human judgments for detecting and correcting fine-grained factual errors in LM outputs?",
+   "status": "uncertain",
+   "answer": "[1][3]",
+   "cited": [
+    "2401.06855#0",
+    "2402.13249#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.06855#0",
+    "2402.12566#0",
+    "2402.13249#0",
+    "2402.05455#0",
+    "2401.02132#1"
+   ],
+   "dense_top5": [
+    "2401.06855#0",
+    "2401.02132#1",
+    "2401.07702#0",
+    "2402.12566#0",
+    "2401.12794#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "q03",
+   "type": "simple",
+   "query": "Which language model supports text generation for more than five hundred African languages?",
+   "status": "answered",
+   "answer": "Cheetah supports 517 African languages [1].",
+   "cited": [
+    "2401.01053#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.01053#0",
+    "2401.10660#0",
+    "2401.18034#0",
+    "2402.09759#0",
+    "2401.16640#0"
+   ],
+   "dense_top5": [
+    "2401.01053#0",
+    "2401.16640#0",
+    "2402.18121#0",
+    "2402.12267#0",
+    "2402.06196#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "q04",
+   "type": "simple",
+   "query": "Why is language identification difficult for texts that mix several languages in one sentence?",
+   "status": "answered",
+   "answer": "Code-switched language identification is harder than expected due to the complexity of identifying multiple languages within a single sentence, and the task is made more challenging by scaling it to more languages and considering simpler models for faster inference [1].",
+   "cited": [
+    "2402.01505#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2402.01505#0",
+    "2402.09696#0",
+    "2402.04222#0",
+    "2402.02113#0",
+    "2402.12730#0"
+   ],
+   "dense_top5": [
+    "2402.04222#0",
+    "2402.01505#0",
+    "2401.14569#0",
+    "2402.16041#0",
+    "2402.02915#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "q05",
+   "type": "simple",
+   "query": "Can ChatGPT translate English into American, Australian or British sign language?",
+   "status": "answered",
+   "answer": "ChatGPT can translate English to American (ASL), Australian (AUSLAN), and British (BSL) sign languages [1].",
+   "cited": [
+    "2401.06804#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.06804#0",
+    "2402.07255#0",
+    "2402.07726#0",
+    "2401.16209#0",
+    "2401.04619#0"
+   ],
+   "dense_top5": [
+    "2401.06804#0",
+    "2403.00127#0",
+    "2402.07255#0",
+    "2401.09984#0",
+    "2402.01917#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "q06",
+   "type": "simple",
+   "query": "How can a watermark be hidden in LLM-generated text using cross-attention without hurting readability?",
+   "status": "answered",
+   "answer": "A new approach to linguistic watermarking of language models is presented in which information is imperceptibly inserted into the output text while preserving its readability and original meaning [1].",
+   "cited": [
+    "2401.06829#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.06829#0",
+    "2401.13927#0",
+    "2402.16578#0",
+    "2402.14007#0",
+    "2402.12948#0"
+   ],
+   "dense_top5": [
+    "2401.06829#0",
+    "2402.14007#0",
+    "2402.16578#0",
+    "2401.13927#0",
+    "2402.12948#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "q07",
+   "type": "simple",
+   "query": "How can speculative decoding be made faster by verifying several draft candidates in batches?",
+   "status": "answered",
+   "answer": "Multi-Candidate Speculative Decoding [1] proposes sampling multiple candidates from a draft model and organizing them in batches for verification, showing significant improvements in acceptance rates on multiple datasets and models.",
+   "cited": [
+    "2401.06706#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.06706#0",
+    "2402.13720#0",
+    "2402.02082#0",
+    "2401.07851#0",
+    "2402.11131#0"
+   ],
+   "dense_top5": [
+    "2401.06706#0",
+    "2402.13720#0",
+    "2401.07851#0",
+    "2402.02082#0",
+    "2402.12374#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "q08",
+   "type": "simple",
+   "query": "How to generate Chinese classical poems with correct format using a token-free model?",
+   "status": "uncertain",
+   "answer": "[1][3]",
+   "cited": [
+    "2401.03512#0",
+    "2401.04952#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.03512#0",
+    "2401.01078#0",
+    "2401.04952#0",
+    "2402.13145#0",
+    "2402.04601#0"
+   ],
+   "dense_top5": [
+    "2401.03512#0",
+    "2401.01078#0",
+    "2401.04952#0",
+    "2402.13145#0",
+    "2401.05707#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "q09",
+   "type": "simple",
+   "query": "How can knowledge editing work for multi-step reasoning by constraining the decoding process?",
+   "status": "uncertain",
+   "answer": "[1][3]",
+   "cited": [
+    "2401.10471#0",
+    "2401.17464#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.10471#0",
+    "2401.17585#0",
+    "2401.17464#0",
+    "2402.11324#0",
+    "2401.17809#1"
+   ],
+   "dense_top5": [
+    "2401.10471#0",
+    "2401.17585#0",
+    "2402.11324#0",
+    "2402.12806#0",
+    "2402.03667#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "q10",
+   "type": "simple",
+   "query": "Can an LLM handle inputs longer than its training length without fine-tuning, for example with grouped and neighbor attention?",
+   "status": "answered",
+   "answer": "LLM Maybe LongLM proposes SelfExtend to extend the context window of LLMs by constructing bi-level attention information [1].",
+   "cited": [
+    "2401.01325#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.01325#0",
+    "2402.04617#0",
+    "2402.02244#0",
+    "2402.10685#0",
+    "2402.10685#1"
+   ],
+   "dense_top5": [
+    "2401.01325#0",
+    "2402.02244#0",
+    "2402.04617#0",
+    "2401.06951#0",
+    "2401.07004#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "q11",
+   "type": "simple",
+   "query": "How can a 13B LLM reach GPT-4 level machine translation quality by training on preferences instead of imitating references?",
+   "status": "answered",
+   "answer": "CPO trains models to avoid generating adequate but not perfect translations, leading to significant improvements [1].",
+   "cited": [
+    "2401.08417#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.08417#0",
+    "2402.15061#0",
+    "2402.18747#0",
+    "2401.08088#0",
+    "2401.06468#0"
+   ],
+   "dense_top5": [
+    "2401.08417#0",
+    "2401.06568#0",
+    "2402.10699#0",
+    "2401.06468#0",
+    "2402.18747#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "q12",
+   "type": "simple",
+   "query": "Is there a generative fact-checking system that explains whether Arabic claims are true?",
+   "status": "uncertain",
+   "answer": "[1][3]",
+   "cited": [
+    "2401.14067#0",
+    "2402.05904#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.14067#0",
+    "2402.12147#0",
+    "2402.05904#0",
+    "2402.11073#0",
+    "2401.15312#0"
+   ],
+   "dense_top5": [
+    "2401.14067#0",
+    "2402.12147#0",
+    "2401.15498#0",
+    "2402.11073#0",
+    "2402.05904#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "q13",
+   "type": "simple",
+   "query": "How well do open-source and commercial LLMs correct grammatical errors in English learner essays?",
+   "status": "answered",
+   "answer": "Open-source and commercial LLMs perform differently on grammatical error correction tasks. Commercial LLMs outperform on benchmarks annotated with fluency corrections as opposed to minimal edits [1]. Open-source models often outperform commercial ones on minimal edit benchmarks [1].",
+   "cited": [
+    "2401.07702#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.07702#0",
+    "2402.01676#0",
+    "2402.11420#0",
+    "2402.17613#0",
+    "2402.15930#0"
+   ],
+   "dense_top5": [
+    "2401.07702#0",
+    "2402.09696#0",
+    "2402.18101#0",
+    "2402.15930#0",
+    "2401.07518#1"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "q14",
+   "type": "simple",
+   "query": "Is there an annotated corpus for simplifying cancer patient education materials to a lower reading level?",
+   "status": "answered",
+   "answer": "Simplified Digestive Cancer (SimpleDC) is introduced as a parallel corpus of cancer education materials tailored for health text simplification research [1].",
+   "cited": [
+    "2401.15043#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.15043#0",
+    "2403.00788#0",
+    "2401.13887#1",
+    "2401.12994#0",
+    "2401.10995#0"
+   ],
+   "dense_top5": [
+    "2401.15043#0",
+    "2401.10995#0",
+    "2402.04075#0",
+    "2402.16406#0",
+    "2401.02034#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "q15",
+   "type": "simple",
+   "query": "How can we tell hallucinations from ordinary errors in automatic speech recognition transcripts?",
+   "status": "answered",
+   "answer": "We propose a perturbation-based method for assessing the susceptibility of an automatic speech recognition (ASR) model to hallucination at test time, which does not require access to the training dataset [1].",
+   "cited": [
+    "2401.01572#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.01572#0",
+    "2401.06855#0",
+    "2402.08021#0",
+    "2401.05551#0",
+    "2401.03205#0"
+   ],
+   "dense_top5": [
+    "2401.01572#0",
+    "2402.08021#0",
+    "2401.03205#0",
+    "2401.06855#0",
+    "2402.03190#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "q16",
+   "type": "simple",
+   "query": "How much does sentiment classification of Maghreb Arabic dialects in Arabizi drop under homograph attacks?",
+   "status": "answered",
+   "answer": "The sentiment classification of Maghreb Arabic dialects in Arabizi drops by 65.3% under homograph attacks [1].",
+   "cited": [
+    "2402.03171#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2402.03171#0",
+    "2402.15313#0",
+    "2402.03477#0",
+    "2402.03477#1",
+    "2402.14867#0"
+   ],
+   "dense_top5": [
+    "2402.03171#0",
+    "2402.15313#0",
+    "2401.07847#0",
+    "2401.15777#0",
+    "2402.03177#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "q17",
+   "type": "simple",
+   "query": "Can asking the model to first analyse the user's intention defend against jailbreak prompts?",
+   "status": "answered",
+   "answer": "Intention Analysis ($\bb{IA}$) works by analyzing the essential intention of the user input and providing final policy-aligned responses based on the first round conversation [1].",
+   "cited": [
+    "2401.06561#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.06561#0",
+    "2401.09798#0",
+    "2402.15690#0",
+    "2402.13494#0",
+    "2401.06373#0"
+   ],
+   "dense_top5": [
+    "2401.06561#0",
+    "2401.09798#0",
+    "2402.16459#0",
+    "2401.09002#0",
+    "2402.15690#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "q18",
+   "type": "simple",
+   "query": "Which compact 1.1B open-source model was pretrained on about one trillion tokens?",
+   "status": "answered",
+   "answer": "TinyLlama is a compact 1.1B open-source model pretrained on about one trillion tokens [1].",
+   "cited": [
+    "2401.02385#0"
+   ],
+   "attempts": 2,
+   "hybrid_top5": [
+    "2401.02385#0",
+    "2402.00159#0",
+    "2402.16819#0",
+    "2402.02791#0",
+    "2401.16658#0"
+   ],
+   "dense_top5": [
+    "2401.02385#0",
+    "2402.14714#0",
+    "2402.16819#0",
+    "2402.00159#0",
+    "2402.01739#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "q19",
+   "type": "simple",
+   "query": "How can sentiment information help generate explanations of sarcasm in multimodal dialogues?",
+   "status": "answered",
+   "answer": "Sentiment information helps by deriving joint sentiment labels for each video-audio clip [1][3].",
+   "cited": [
+    "2402.03658#1",
+    "2402.14428#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2402.03658#1",
+    "2402.03658#0",
+    "2402.14428#0",
+    "2401.06659#0",
+    "2401.13298#0"
+   ],
+   "dense_top5": [
+    "2402.03658#1",
+    "2402.03658#0",
+    "2402.14428#0",
+    "2401.10653#0",
+    "2401.06659#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "q20",
+   "type": "simple",
+   "query": "How to close the gap between what retrievers return and what context an LLM prefers in retrieval-augmented generation?",
+   "status": "answered",
+   "answer": "The proposed method in [1] examines a novel bridge mechanism to close the gap between what retrievers return and what context an LLM prefers in retrieval-augmented generation by validating the ranking and selection assumptions of retrievers and proposing a framework that chains supervised and reinforcement learning to train a bridge model.",
+   "cited": [
+    "2401.06954#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.06954#0",
+    "2401.15884#0",
+    "2402.13178#0",
+    "2402.13542#0",
+    "2402.11794#0"
+   ],
+   "dense_top5": [
+    "2401.06954#0",
+    "2402.01733#1",
+    "2401.15884#0",
+    "2402.11457#0",
+    "2401.11911#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "c1",
+   "type": "complex",
+   "query": "Compare at least two recent approaches to accelerating speculative decoding.",
+   "status": "answered",
+   "answer": "Sequoia introduces a dynamic programming algorithm for finding the optimal tree structure for speculated tokens, achieving up to 4.04x speedup on Llama2-7B, 3.73x on Llama2-13B, and 2.27x on Vicuna-33B [4]. Chimera fuses all tokens into a lightweight draft model, achieving an average latency speedup ratio of 2.7x compared to vanilla auto-regressive decoding [5].",
+   "cited": [
+    "2402.12374#0",
+    "2402.15758#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.07851#0",
+    "2402.13720#0",
+    "2402.11131#0",
+    "2402.12374#0",
+    "2402.15758#0"
+   ],
+   "dense_top5": [
+    "2402.12374#0",
+    "2401.07851#0",
+    "2402.02082#0",
+    "2402.11131#0",
+    "2402.13720#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 0.6,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "c2",
+   "type": "complex",
+   "query": "Which techniques extend the context window of LLMs, and which of them work without fine-tuning?",
+   "status": "answered",
+   "answer": "SelfExtend works without fine-tuning [2]. LongRoPE extends context window without fine-tuning [3].",
+   "cited": [
+    "2401.01325#0",
+    "2402.13753#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.07004#0",
+    "2401.01325#0",
+    "2402.13753#0",
+    "2402.16617#0",
+    "2402.11577#0"
+   ],
+   "dense_top5": [
+    "2401.07004#0",
+    "2402.03009#0",
+    "2401.07793#1",
+    "2402.13753#0",
+    "2402.16363#1"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "c3",
+   "type": "complex",
+   "query": "What approaches to sign language translation are described, and how do they cope with scarce parallel data?",
+   "status": "answered",
+   "answer": "1. [1] proposes USLNet for sign language translation and generation without parallel data, addressing cross-modality discrepancy with a sliding window method. 2. [4] introduces SSVP-SLT for privacy-aware SLT at scale, using self-supervised video pretraining on anonymized data.",
+   "cited": [
+    "2402.07726#0",
+    "2402.09611#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2402.07726#0",
+    "2401.06804#0",
+    "2402.07255#0",
+    "2402.09611#0",
+    "2401.16086#0"
+   ],
+   "dense_top5": [
+    "2401.06804#0",
+    "2402.07255#0",
+    "2402.07726#0",
+    "2402.01939#0",
+    "2402.09611#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": true,
+   "correct": true
+  },
+  {
+   "id": "c4",
+   "type": "complex",
+   "query": "How do recent papers propose to watermark text generated by LLMs?",
+   "status": "answered",
+   "answer": "Adaptive Text Watermark [1] proposes adaptive watermarking strategies to maintain text quality and robustness. GumbelSoft [2] introduces diversified watermarking via the GumbelMax-trick to enhance generation diversity. Multi-Bit Distortion-Free Watermarking [4] extends existing methods to embed multiple bits of meta-information.",
+   "cited": [
+    "2401.13927#0",
+    "2402.12948#0",
+    "2402.16578#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.13927#0",
+    "2402.12948#0",
+    "2402.14007#0",
+    "2402.16578#0",
+    "2402.05864#0"
+   ],
+   "dense_top5": [
+    "2402.14007#0",
+    "2401.13927#0",
+    "2402.05864#0",
+    "2402.12948#0",
+    "2402.16578#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 0.667,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "c5",
+   "type": "complex",
+   "query": "How are language models used to generate or augment math word problems?",
+   "status": "answered",
+   "answer": "MATHWELL uses teacher annotations to finetune a 70B language model for generating educational math word problems [1]. MathGenie generates diverse and reliable math problems from a small-scale problem-solution dataset by augmenting the ground-truth solutions and training a back-translation model [3].",
+   "cited": [
+    "2402.15861#0",
+    "2402.16352#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2402.15861#0",
+    "2401.09003#0",
+    "2402.16352#0",
+    "2403.00800#0",
+    "2401.18070#0"
+   ],
+   "dense_top5": [
+    "2402.15861#0",
+    "2402.00157#0",
+    "2401.09003#0",
+    "2401.18070#0",
+    "2402.15764#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 0.667,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "c6",
+   "type": "complex",
+   "query": "What do recent studies say about detecting hallucinations, including from the model's hidden states?",
+   "status": "answered",
+   "answer": "An Empirical Investigation of LLM's Hidden States [1] and INSIDE: LLMs' Internal States Retain the Power of Hallucination Detection [2] both discuss the use of LLMs' hidden states for detecting hallucinations.",
+   "cited": [
+    "2402.09733#0",
+    "2402.03744#0"
+   ],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2402.09733#0",
+    "2402.03744#0",
+    "2401.06792#0",
+    "2402.14488#0",
+    "2402.14545#0"
+   ],
+   "dense_top5": [
+    "2401.06792#0",
+    "2402.03190#0",
+    "2401.01572#0",
+    "2401.03205#0",
+    "2402.08021#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 0.333,
+   "grounded": true,
+   "correct": false
+  },
+  {
+   "id": "c7",
+   "type": "complex",
+   "query": "How do hallucinations of large models in legal questions compare with hallucinations in speech recognition?",
+   "status": "refused",
+   "answer": "The provided abstracts do not contain enough information to answer this question.",
+   "cited": [],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.01301#0",
+    "2401.01572#0",
+    "2402.08021#0",
+    "2402.19103#0",
+    "2401.06792#0"
+   ],
+   "dense_top5": [
+    "2401.01301#0",
+    "2401.01572#0",
+    "2402.08021#0",
+    "2402.19103#0",
+    "2401.03205#0"
+   ],
+   "hit5_hybrid": true,
+   "hit5_dense": true,
+   "coverage5_hybrid": 1.0,
+   "grounded": null,
+   "correct": false
+  },
+  {
+   "id": "n1",
+   "type": "negative",
+   "query": "Who won the 2022 FIFA World Cup?",
+   "status": "refused",
+   "answer": "The provided abstracts do not contain enough information to answer this question.",
+   "cited": [],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.11817#0",
+    "2402.10963#0",
+    "2402.18385#0",
+    "2402.08756#0",
+    "2401.14654#0"
+   ],
+   "dense_top5": [
+    "2402.10963#0",
+    "2402.08756#0",
+    "2402.01704#1",
+    "2402.01874#1",
+    "2401.10020#0"
+   ],
+   "hit5_hybrid": null,
+   "hit5_dense": null,
+   "coverage5_hybrid": null,
+   "grounded": null,
+   "correct": true
+  },
+  {
+   "id": "n2",
+   "type": "negative",
+   "query": "Give me a recipe for pistachio ice cream.",
+   "status": "refused",
+   "answer": "The provided abstracts do not contain enough information to answer this question.",
+   "cited": [],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.05199#0",
+    "2402.17447#0",
+    "2401.12088#0",
+    "2402.06733#0",
+    "2401.06930#0"
+   ],
+   "dense_top5": [
+    "2401.05199#0",
+    "2401.06930#0",
+    "2402.17447#0",
+    "2401.12088#0",
+    "2402.17119#0"
+   ],
+   "hit5_hybrid": null,
+   "hit5_dense": null,
+   "coverage5_hybrid": null,
+   "grounded": null,
+   "correct": true
+  },
+  {
+   "id": "n3",
+   "type": "negative",
+   "query": "What did the Llama 4 paper released in 2025 report about its training data?",
+   "status": "refused",
+   "answer": "The provided abstracts do not contain enough information to answer this question.",
+   "cited": [],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.02415#0",
+    "2402.12749#0",
+    "2402.01980#0",
+    "2402.03927#0",
+    "2402.08113#1"
+   ],
+   "dense_top5": [
+    "2402.08113#1",
+    "2401.02415#0",
+    "2402.10963#1",
+    "2401.15006#0",
+    "2402.12749#0"
+   ],
+   "hit5_hybrid": null,
+   "hit5_dense": null,
+   "coverage5_hybrid": null,
+   "grounded": null,
+   "correct": true
+  },
+  {
+   "id": "n4",
+   "type": "negative",
+   "query": "How does photosynthesis convert light into chemical energy?",
+   "status": "refused",
+   "answer": "The provided abstracts do not contain enough information to answer this question.",
+   "cited": [],
+   "attempts": 1,
+   "hybrid_top5": [
+    "2401.14818#0",
+    "2401.09839#0",
+    "2402.18043#0",
+    "2401.14637#0",
+    "2403.00791#0"
+   ],
+   "dense_top5": [
+    "2401.09839#0",
+    "2401.14637#0",
+    "2403.00791#0",
+    "2402.06964#0",
+    "2401.01600#0"
+   ],
+   "hit5_hybrid": null,
+   "hit5_dense": null,
+   "coverage5_hybrid": null,
+   "grounded": null,
+   "correct": true
+  }
+ ]
+}

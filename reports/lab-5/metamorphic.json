@@ -1,0 +1,245 @@
+{
+ "summary": {
+  "mr1_invariant_groups": "6/6",
+  "mr1_hit5_all_queries": 1.0,
+  "mean_top5_jaccard": 0.318,
+  "mean_mr2_cited_jaccard": 0.713,
+  "mean_mr3_jaccard": 0.5
+ },
+ "groups": [
+  {
+   "relevant": "2401.01053#0",
+   "queries": [
+    "Which language model supports text generation for more than five hundred African languages?",
+    "Is there a multilingual NLG model covering hundreds of African languages?",
+    "Name a generation model built for low-resource languages of Africa."
+   ],
+   "hit5": [
+    true,
+    true,
+    true
+   ],
+   "mr1_invariant": true,
+   "top5_jaccard": 0.111,
+   "status": [
+    "answered",
+    "answered",
+    "answered"
+   ],
+   "cited_docs": [
+    [
+     "2401.01053"
+    ],
+    [
+     "2401.01053"
+    ],
+    [
+     "2401.01053"
+    ]
+   ],
+   "mr2_cited_jaccard": 1.0,
+   "mr3_cited_original": [
+    "2401.01053"
+   ],
+   "mr3_cited_reversed": [
+    "2401.01053"
+   ],
+   "mr3_jaccard": 1.0
+  },
+  {
+   "relevant": "2401.06561#0",
+   "queries": [
+    "Can asking the model to first analyse the user's intention defend against jailbreak prompts?",
+    "Does intention analysis help LLMs resist jailbreaks?",
+    "A two-stage defense where the model first works out what the user really wants: does it stop jailbreaks?"
+   ],
+   "hit5": [
+    true,
+    true,
+    true
+   ],
+   "mr1_invariant": true,
+   "top5_jaccard": 0.263,
+   "status": [
+    "answered",
+    "uncertain",
+    "refused"
+   ],
+   "cited_docs": [
+    [
+     "2401.06561"
+    ],
+    [
+     "2401.03729",
+     "2401.06561"
+    ],
+    []
+   ],
+   "mr2_cited_jaccard": 0.167,
+   "mr3_cited_original": [
+    "2401.06561"
+   ],
+   "mr3_cited_reversed": [
+    "2401.06373",
+    "2402.15690"
+   ],
+   "mr3_jaccard": 0.0
+  },
+  {
+   "relevant": "2401.01325#0",
+   "queries": [
+    "Can an LLM handle inputs longer than its training length without fine-tuning?",
+    "How to extend a model's context window with no additional training?",
+    "Which method uses grouped and neighbor attention to process long inputs?"
+   ],
+   "hit5": [
+    true,
+    true,
+    true
+   ],
+   "mr1_invariant": true,
+   "top5_jaccard": 0.157,
+   "status": [
+    "answered",
+    "answered",
+    "answered"
+   ],
+   "cited_docs": [
+    [
+     "2401.01325",
+     "2402.04617"
+    ],
+    [
+     "2401.01325"
+    ],
+    [
+     "2401.01325"
+    ]
+   ],
+   "mr2_cited_jaccard": 0.667,
+   "mr3_cited_original": [
+    "2401.01325",
+    "2402.04617"
+   ],
+   "mr3_cited_reversed": [],
+   "mr3_jaccard": 0.0
+  },
+  {
+   "relevant": "2402.03171#0",
+   "queries": [
+    "How much does sentiment classification of Maghreb Arabic dialects drop under homograph attacks?",
+    "What happens to North African Arabizi sentiment analyzers when homographs are substituted?",
+    "Are transformer sentiment classifiers for Arabizi robust to homograph attacks?"
+   ],
+   "hit5": [
+    true,
+    true,
+    true
+   ],
+   "mr1_invariant": true,
+   "top5_jaccard": 0.217,
+   "status": [
+    "answered",
+    "answered",
+    "answered"
+   ],
+   "cited_docs": [
+    [
+     "2402.03171"
+    ],
+    [
+     "2402.03171"
+    ],
+    [
+     "2402.03171"
+    ]
+   ],
+   "mr2_cited_jaccard": 1.0,
+   "mr3_cited_original": [
+    "2402.03171"
+   ],
+   "mr3_cited_reversed": [
+    "2402.03171"
+   ],
+   "mr3_jaccard": 1.0
+  },
+  {
+   "relevant": "2401.02385#0",
+   "queries": [
+    "Which compact 1.1B open-source model was pretrained on about one trillion tokens?",
+    "Tell me about TinyLlama.",
+    "Is there a small Llama-2-based model trained on a trillion tokens?"
+   ],
+   "hit5": [
+    true,
+    true,
+    true
+   ],
+   "mr1_invariant": true,
+   "top5_jaccard": 0.157,
+   "status": [
+    "answered",
+    "uncertain",
+    "uncertain"
+   ],
+   "cited_docs": [
+    [
+     "2401.02385"
+    ],
+    [
+     "2401.02385",
+     "2402.00841"
+    ],
+    [
+     "2401.02385",
+     "2401.16818"
+    ]
+   ],
+   "mr2_cited_jaccard": 0.444,
+   "mr3_cited_original": [
+    "2401.02385"
+   ],
+   "mr3_cited_reversed": [
+    "2401.02385"
+   ],
+   "mr3_jaccard": 1.0
+  },
+  {
+   "relevant": "2401.06829#0",
+   "queries": [
+    "How can a watermark be hidden in LLM-generated text using cross-attention?",
+    "Watermarking language model output with a cross-attention mechanism",
+    "Is there a way to embed an invisible watermark in generated text during inference via cross-attention?"
+   ],
+   "hit5": [
+    true,
+    true,
+    true
+   ],
+   "mr1_invariant": true,
+   "top5_jaccard": 1.0,
+   "status": [
+    "answered",
+    "answered",
+    "answered"
+   ],
+   "cited_docs": [
+    [
+     "2401.06829"
+    ],
+    [
+     "2401.06829"
+    ],
+    [
+     "2401.06829"
+    ]
+   ],
+   "mr2_cited_jaccard": 1.0,
+   "mr3_cited_original": [
+    "2401.06829"
+   ],
+   "mr3_cited_reversed": [],
+   "mr3_jaccard": 0.0
+  }
+ ]
+}

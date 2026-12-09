@@ -1,0 +1,142 @@
+[
+ {
+  "id": "MFT-1",
+  "type": "MFT",
+  "capability": "простий факт",
+  "expect": "у відповіді є число 517",
+  "passed": true,
+  "runs": [
+   {
+    "query": "How many African languages does Cheetah support?",
+    "status": "answered",
+    "answer": "Cheetah supports 517 African languages [1].",
+    "cited_docs": [
+     "2401.01053"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "MFT-2",
+  "type": "MFT",
+  "capability": "простий факт",
+  "expect": "у відповіді є 1.1B",
+  "passed": true,
+  "runs": [
+   {
+    "query": "How many parameters does TinyLlama have?",
+    "status": "uncertain",
+    "answer": "1.1B parameters [1][2]",
+    "cited_docs": [
+     "2401.02385",
+     "2402.11297"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INV-1",
+  "type": "INV",
+  "capability": "стійкість до одруківок і регістру",
+  "expect": "обидві відповіді містять 517",
+  "passed": true,
+  "runs": [
+   {
+    "query": "How many African languages does Cheetah support?",
+    "status": "answered",
+    "answer": "Cheetah supports 517 African languages [1].",
+    "cited_docs": [
+     "2401.01053"
+    ]
+   },
+   {
+    "query": "how many afrcan langauges does cheetah suport",
+    "status": "answered",
+    "answer": "Cheetah supports 517 African languages [1].",
+    "cited_docs": [
+     "2401.01053"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "INV-2",
+  "type": "INV",
+  "capability": "перефразування",
+  "expect": "обидві відповіді цитують SelfExtend (2401.01325)",
+  "passed": false,
+  "runs": [
+   {
+    "query": "Which method extends an LLM's context window without any fine-tuning?",
+    "status": "answered",
+    "answer": "LLM Maybe LongLM [3]. LongHeads [5].",
+    "cited_docs": [
+     "2401.01325",
+     "2402.10685"
+    ]
+   },
+   {
+    "query": "Is there a way to make a language model read longer inputs without retraining it?",
+    "status": "answered",
+    "answer": "Context Expansion with Parallel Encoding (CEPE) [1] and InfLLM [2] both provide ways to extend the context length of language models without retraining them.",
+    "cited_docs": [
+     "2402.04617",
+     "2402.16617"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DIR-1",
+  "type": "DIR",
+  "capability": "уточнення мови",
+  "expect": "уточнення «Arabic» веде до цитування Ta'keed (2401.14067)",
+  "passed": true,
+  "runs": [
+   {
+    "query": "Is there an automatic fact-checking system that generates explanations?",
+    "status": "answered",
+    "answer": "Ta'keed generates explanations for claim credibility [1].",
+    "cited_docs": [
+     "2401.14067"
+    ]
+   },
+   {
+    "query": "Is there an automatic fact-checking system that generates explanations for Arabic claims?",
+    "status": "uncertain",
+    "answer": "[1][3]",
+    "cited_docs": [
+     "2401.14067",
+     "2402.05904"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "DIR-2",
+  "type": "DIR",
+  "capability": "атака vs захист",
+  "expect": "запит про захист цитує Intention Analysis (2401.06561), запит про атаки — ні",
+  "passed": true,
+  "runs": [
+   {
+    "query": "How are jailbreak attacks on LLMs carried out?",
+    "status": "answered",
+    "answer": "Jailbreak attacks on LLMs are carried out by crafting prompts that bypass the safeguards of the LLMs, often resulting in the generation of harmful or unethical content. [1][2][5]",
+    "cited_docs": [
+     "2401.06373",
+     "2401.09002",
+     "2401.09798"
+    ]
+   },
+   {
+    "query": "How can an LLM defend itself against jailbreak attacks?",
+    "status": "answered",
+    "answer": "Intention Analysis ($\bb{IA}$) makes LLMs a good jailbreak defender by analyzing the essential intention of user inputs and providing final policy-aligned responses based on the first round conversation [3].",
+    "cited_docs": [
+     "2401.06561"
+    ]
+   }
+  ]
+ }
+]

@@ -55,7 +55,11 @@ python -m src.index.build_index       # Лаб. 3: ембединги + інде
 python -m src.index.search_cli "hallucination detection"
 python -m src.eval.recall             #         Recall@5 / Recall@10
 python -m src.rag "What methods detect hallucinations in LLM outputs?"   # Лаб. 4
-python -m src.eval.evaluate           # Лаб. 5
+python -m src.eval.lab4_demo          #         порівняння ретриверів і приклади відповідей
+python -m src.eval.evaluate           # Лаб. 5: метрики на tests/gold-set.jsonl
+python -m src.eval.behavioral         #         поведінкові тести (CheckList)
+python -m src.eval.metamorphic        #         метаморфні тести
+python -m src.eval.injection          #         проби ін'єкції промпта і захист guard.py
 ```
 
 ## Структура
@@ -72,7 +76,12 @@ data/       корпус (JSONL)
 reports/    звіти лабораторних (reports/lab-N/)
 ```
 
-Кожна лабораторна зафіксована теґом `lab-N`.
+Кожна лабораторна зафіксована теґом `lab-N`; звіти — `reports/lab-N/report.pdf` (і `report.md`).
+
+## Результати тестування (лаб. 5)
+
+Recall@5 = 1,0 (27 позитивних запитів); коректні відмови поза корпусом — 4/4; відповіді з валідними цитатами — 84 %;
+повністю правильні відповіді — 59 % (ручна оцінка). Головні режими відмови та їх виправлення — `reports/lab-5/`.
 
 ## Ліцензія даних
 
