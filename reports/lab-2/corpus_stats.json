@@ -1,0 +1,111 @@
+{
+ "documents_raw": 2426,
+ "documents_clean": 2426,
+ "date_range": [
+  "2024-01-01",
+  "2024-02-29"
+ ],
+ "words_per_document": {
+  "mean": 166.8,
+  "median": 165.0,
+  "min": 18,
+  "max": 291
+ },
+ "chunks": 2662,
+ "documents_with_2plus_chunks": 236,
+ "chunk_words": {
+  "mean": 154.7,
+  "median": 160.0,
+  "min": 18,
+  "max": 220
+ },
+ "top20_words": [
+  [
+   "models",
+   4023
+  ],
+  [
+   "llms",
+   3604
+  ],
+  [
+   "language",
+   3390
+  ],
+  [
+   "model",
+   2368
+  ],
+  [
+   "data",
+   1811
+  ],
+  [
+   "performance",
+   1716
+  ],
+  [
+   "large",
+   1663
+  ],
+  [
+   "tasks",
+   1563
+  ],
+  [
+   "knowledge",
+   1186
+  ],
+  [
+   "methods",
+   1067
+  ],
+  [
+   "text",
+   1057
+  ],
+  [
+   "results",
+   958
+  ],
+  [
+   "llm",
+   946
+  ],
+  [
+   "paper",
+   934
+  ],
+  [
+   "training",
+   929
+  ],
+  [
+   "dataset",
+   910
+  ],
+  [
+   "propose",
+   908
+  ],
+  [
+   "reasoning",
+   881
+  ],
+  [
+   "datasets",
+   879
+  ],
+  [
+   "information",
+   850
+  ]
+ ],
+ "clean_stats": {
+  "raw": 2426,
+  "too_short": 0,
+  "duplicate": 0,
+  "html_removed": 29,
+  "clean": 2426
+ }
+}
