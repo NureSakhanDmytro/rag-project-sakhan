@@ -1,0 +1,71 @@
+{
+ "status": "uncertain",
+ "answer": "TinyLlama is a compact 1.1B language model pretrained on around 1 trillion tokens for approximately 3 epochs. It leverages various advances contributed by the open-source community and achieves better computational efficiency. Despite its relatively small size, it demonstrates remarkable performance in a series of downstream tasks.",
+ "citations": [],
+ "warning": "the model's answer did not satisfy the citation contract after one retry",
+ "attempts": [
+  {
+   "raw": "{\"answer\": \"1\", \"citations\": [1], \"insufficient_context\": false}",
+   "violations": [
+    "the answer has no text besides the citations: write 2-5 sentences answering the question, each followed by [n]",
+    "the answer cites no source: put [n] after every claim",
+    "field \"citations\" [1] must list exactly the numbers used in the answer []"
+   ]
+  },
+  {
+   "raw": "{\"answer\": \"TinyLlama is a compact 1.1B language model pretrained on around 1 trillion tokens for approximately 3 epochs. It leverages various advances contributed by the open-source community and achieves better computational efficiency. Despite its relatively small size, it demonstrates remarkable performance in a series of downstream tasks.\", \"citations\": [1], \"insufficient_context\": false}",
+   "violations": [
+    "the answer cites no source: put [n] after every claim",
+    "field \"citations\" [1] must list exactly the numbers used in the answer []"
+   ]
+  }
+ ],
+ "question": "What is TinyLlama?",
+ "retrieval_method": "hybrid",
+ "retrieved": [
+  {
+   "n": 1,
+   "chunk_id": "2401.02385#0",
+   "title": "TinyLlama: An Open-Source Small Language Model",
+   "score": 0.03279,
+   "dense_rank": 1,
+   "bm25_rank": 1
+  },
+  {
+   "n": 2,
+   "chunk_id": "2402.11297#0",
+   "title": "MMMModal -- Multi-Images Multi-Audio Multi-turn Multi-Modal",
+   "score": 0.03226,
+   "dense_rank": 2,
+   "bm25_rank": 2
+  },
+  {
+   "n": 3,
+   "chunk_id": "2402.00841#0",
+   "title": "Tiny Titans: Can Smaller Large Language Models Punch Above Their Weight in the Real World for Meeting Summarization?",
+   "score": 0.03126,
+   "dense_rank": 5,
+   "bm25_rank": 3
+  },
+  {
+   "n": 4,
+   "chunk_id": "2401.16640#0",
+   "title": "TeenyTinyLlama: open-source tiny language models trained in Brazilian Portuguese",
+   "score": 0.01587,
+   "dense_rank": 3,
+   "bm25_rank": null
+  },
+  {
+   "n": 5,
+   "chunk_id": "2402.01765#0",
+   "title": "LLMs Simulate Big Five Personality Traits: Further Evidence",
+   "score": 0.01562,
+   "dense_rank": 4,
+   "bm25_rank": null
+  }
+ ],
+ "seconds": {
+  "retrieval": 0.31,
+  "generation": 1.56
+ }
+}

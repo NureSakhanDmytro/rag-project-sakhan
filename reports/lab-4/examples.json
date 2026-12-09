@@ -1,0 +1,470 @@
+[
+ {
+  "status": "answered",
+  "answer": "Specially, we construct a new hallucination benchmark HaluEval 2.0, and designs a simple yet effective detection method for LLM hallucination. [1][3]",
+  "citations": [
+   {
+    "n": 1,
+    "chunk_id": "2401.03205#0",
+    "title": "The Dawn After the Dark: An Empirical Study on Factuality Hallucination in Large Language Models",
+    "url": "https://arxiv.org/abs/2401.03205v1"
+   },
+   {
+    "n": 3,
+    "chunk_id": "2402.14545#0",
+    "title": "Less is More: Mitigating Multimodal Hallucination from an EOS Decision Perspective",
+    "url": "https://arxiv.org/abs/2402.14545v2"
+   }
+  ],
+  "attempts": [
+   {
+    "raw": "{\"answer\": \"Specially, we construct a new hallucination benchmark HaluEval 2.0, and designs a simple yet effective detection method for LLM hallucination. [1][3]\", \"citations\": [1, 3], \"insufficient_context\": false}",
+    "violations": []
+   }
+  ],
+  "question": "What methods detect hallucinations in LLM outputs?",
+  "retrieval_method": "hybrid",
+  "retrieved": [
+   {
+    "n": 1,
+    "chunk_id": "2401.03205#0",
+    "title": "The Dawn After the Dark: An Empirical Study on Factuality Hallucination in Large Language Models",
+    "score": 0.03202,
+    "dense_rank": 1,
+    "bm25_rank": 4
+   },
+   {
+    "n": 2,
+    "chunk_id": "2401.06855#0",
+    "title": "Fine-grained Hallucination Detection and Editing for Language Models",
+    "score": 0.03048,
+    "dense_rank": 11,
+    "bm25_rank": 1
+   },
+   {
+    "n": 3,
+    "chunk_id": "2402.14545#0",
+    "title": "Less is More: Mitigating Multimodal Hallucination from an EOS Decision Perspective",
+    "score": 0.03016,
+    "dense_rank": 10,
+    "bm25_rank": 3
+   },
+   {
+    "n": 4,
+    "chunk_id": "2401.01572#0",
+    "title": "Hallucinations in Neural Automatic Speech Recognition: Identifying Errors and Hallucinatory Models",
+    "score": 0.02927,
+    "dense_rank": 12,
+    "bm25_rank": 5
+   },
+   {
+    "n": 5,
+    "chunk_id": "2401.06792#0",
+    "title": "LightHouse: A Survey of AGI Hallucination",
+    "score": 0.02878,
+    "dense_rank": 4,
+    "bm25_rank": 16
+   }
+  ],
+  "seconds": {
+   "retrieval": 0.03,
+   "generation": 1.03
+  }
+ },
+ {
+  "status": "answered",
+  "answer": "Cheetah supports 517 African languages [1].",
+  "citations": [
+   {
+    "n": 1,
+    "chunk_id": "2401.01053#0",
+    "title": "Cheetah: Natural Language Generation for 517 African Languages",
+    "url": "https://arxiv.org/abs/2401.01053v3"
+   }
+  ],
+  "attempts": [
+   {
+    "raw": "{\"answer\": \"1\", \"citations\": [1], \"insufficient_context\": false}",
+    "violations": [
+     "the answer has no text besides the citations: write 2-5 sentences answering the question, each followed by [n]",
+     "the answer cites no source: put [n] after every claim",
+     "field \"citations\" [1] must list exactly the numbers used in the answer []"
+    ]
+   },
+   {
+    "raw": "{\n  \"answer\": \"Cheetah supports 517 African languages [1].\",\n  \"citations\": [1],\n  \"insufficient_context\": false\n}",
+    "violations": []
+   }
+  ],
+  "question": "Which model supports natural language generation for African languages, and how many languages does it cover?",
+  "retrieval_method": "hybrid",
+  "retrieved": [
+   {
+    "n": 1,
+    "chunk_id": "2401.01053#0",
+    "title": "Cheetah: Natural Language Generation for 517 African Languages",
+    "score": 0.03279,
+    "dense_rank": 1,
+    "bm25_rank": 1
+   },
+   {
+    "n": 2,
+    "chunk_id": "2401.13303#0",
+    "title": "MaLA-500: Massive Language Adaptation of Large Language Models",
+    "score": 0.02971,
+    "dense_rank": 11,
+    "bm25_rank": 4
+   },
+   {
+    "n": 3,
+    "chunk_id": "2402.08015#0",
+    "title": "Walia-LLM: Enhancing Amharic-LLaMA by Integrating Task-Specific and Generative Datasets",
+    "score": 0.02828,
+    "dense_rank": 4,
+    "bm25_rank": 19
+   },
+   {
+    "n": 4,
+    "chunk_id": "2402.18025#0",
+    "title": "Hire a Linguist!: Learning Endangered Languages in LLMs with In-Context Linguistic Descriptions",
+    "score": 0.02783,
+    "dense_rank": 9,
+    "bm25_rank": 15
+   },
+   {
+    "n": 5,
+    "chunk_id": "2402.18121#0",
+    "title": "Saving the legacy of Hero Ibash: Evaluating Four Language Models for Aminoacian",
+    "score": 0.01613,
+    "dense_rank": 2,
+    "bm25_rank": null
+   }
+  ],
+  "seconds": {
+   "retrieval": 0.02,
+   "generation": 0.95
+  }
+ },
+ {
+  "status": "answered",
+  "answer": "Speculative Streaming fuses drafting into the target model by changing the fine-tuning objective from next token prediction to future n-gram prediction [5]. Ouroboros introduces a method to generate longer drafts phrase by phrase for faster speculative decoding [4].",
+  "citations": [
+   {
+    "n": 4,
+    "chunk_id": "2402.13720#0",
+    "title": "Ouroboros: Generating Longer Drafts Phrase by Phrase for Faster Speculative Decoding",
+    "url": "https://arxiv.org/abs/2402.13720v3"
+   },
+   {
+    "n": 5,
+    "chunk_id": "2402.11131#0",
+    "title": "Speculative Streaming: Fast LLM Inference without Auxiliary Models",
+    "url": "https://arxiv.org/abs/2402.11131v1"
+   }
+  ],
+  "attempts": [
+   {
+    "raw": "{\"answer\": \"Speculative Streaming fuses drafting into the target model by changing the fine-tuning objective from next token prediction to future n-gram prediction [5]. Ouroboros introduces a method to generate longer drafts phrase by phrase for faster speculative decoding [4].\", \"citations\": [4, 5], \"insufficient_context\": false}",
+    "violations": []
+   }
+  ],
+  "question": "How can speculative decoding be accelerated?",
+  "retrieval_method": "hybrid",
+  "retrieved": [
+   {
+    "n": 1,
+    "chunk_id": "2401.07851#0",
+    "title": "Unlocking Efficiency in Large Language Model Inference: A Comprehensive Survey of Speculative Decoding",
+    "score": 0.03227,
+    "dense_rank": 3,
+    "bm25_rank": 1
+   },
+   {
+    "n": 2,
+    "chunk_id": "2402.12374#0",
+    "title": "Sequoia: Scalable, Robust, and Hardware-aware Speculative Decoding",
+    "score": 0.03154,
+    "dense_rank": 1,
+    "bm25_rank": 6
+   },
+   {
+    "n": 3,
+    "chunk_id": "2402.02082#0",
+    "title": "GliDe with a CaPE: A Low-Hassle Method to Accelerate Speculative Decoding",
+    "score": 0.03151,
+    "dense_rank": 2,
+    "bm25_rank": 5
+   },
+   {
+    "n": 4,
+    "chunk_id": "2402.13720#0",
+    "title": "Ouroboros: Generating Longer Drafts Phrase by Phrase for Faster Speculative Decoding",
+    "score": 0.03151,
+    "dense_rank": 5,
+    "bm25_rank": 2
+   },
+   {
+    "n": 5,
+    "chunk_id": "2402.11131#0",
+    "title": "Speculative Streaming: Fast LLM Inference without Auxiliary Models",
+    "score": 0.0315,
+    "dense_rank": 4,
+    "bm25_rank": 3
+   }
+  ],
+  "seconds": {
+   "retrieval": 0.02,
+   "generation": 1.13
+  }
+ },
+ {
+  "status": "refused",
+  "answer": "The provided abstracts do not contain enough information to answer this question.",
+  "citations": [],
+  "attempts": [
+   {
+    "raw": "{\"answer\": \"Insufficient_context: [1][2][3][4][5]\", \"citations\": [], \"insufficient_context\": true}",
+    "violations": []
+   }
+  ],
+  "question": "How can LLMs be defended against jailbreak attacks?",
+  "retrieval_method": "hybrid",
+  "retrieved": [
+   {
+    "n": 1,
+    "chunk_id": "2401.09798#0",
+    "title": "All in How You Ask for It: Simple Black-Box Method for Jailbreak Attacks",
+    "score": 0.03252,
+    "dense_rank": 2,
+    "bm25_rank": 1
+   },
+   {
+    "n": 2,
+    "chunk_id": "2401.06373#0",
+    "title": "How Johnny Can Persuade LLMs to Jailbreak Them: Rethinking Persuasion to Challenge AI Safety by Humanizing LLMs",
+    "score": 0.03037,
+    "dense_rank": 9,
+    "bm25_rank": 3
+   },
+   {
+    "n": 3,
+    "chunk_id": "2401.09002#0",
+    "title": "AttackEval: How to Evaluate the Effectiveness of Jailbreak Attacking on Large Language Models",
+    "score": 0.03031,
+    "dense_rank": 7,
+    "bm25_rank": 5
+   },
+   {
+    "n": 4,
+    "chunk_id": "2401.06561#0",
+    "title": "Intention Analysis Makes LLMs A Good Jailbreak Defender",
+    "score": 0.03012,
+    "dense_rank": 4,
+    "bm25_rank": 9
+   },
+   {
+    "n": 5,
+    "chunk_id": "2401.17256#0",
+    "title": "Weak-to-Strong Jailbreaking on Large Language Models",
+    "score": 0.03008,
+    "dense_rank": 6,
+    "bm25_rank": 7
+   }
+  ],
+  "seconds": {
+   "retrieval": 0.02,
+   "generation": 0.5
+  }
+ },
+ {
+  "status": "answered",
+  "answer": "SelfExtend proposes constructing bi-level attention information to extend the context window of LLMs without fine-tuning [2].",
+  "citations": [
+   {
+    "n": 2,
+    "chunk_id": "2401.01325#0",
+    "title": "LLM Maybe LongLM: Self-Extend LLM Context Window Without Tuning",
+    "url": "https://arxiv.org/abs/2401.01325v3"
+   }
+  ],
+  "attempts": [
+   {
+    "raw": "{\"answer\": \"SelfExtend proposes constructing bi-level attention information to extend the context window of LLMs without fine-tuning [2].\", \"citations\": [2], \"insufficient_context\": false}",
+    "violations": []
+   }
+  ],
+  "question": "How can the context window of an LLM be extended without fine-tuning?",
+  "retrieval_method": "hybrid",
+  "retrieved": [
+   {
+    "n": 1,
+    "chunk_id": "2402.13753#0",
+    "title": "LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens",
+    "score": 0.03252,
+    "dense_rank": 2,
+    "bm25_rank": 1
+   },
+   {
+    "n": 2,
+    "chunk_id": "2401.01325#0",
+    "title": "LLM Maybe LongLM: Self-Extend LLM Context Window Without Tuning",
+    "score": 0.0315,
+    "dense_rank": 4,
+    "bm25_rank": 3
+   },
+   {
+    "n": 3,
+    "chunk_id": "2401.07793#1",
+    "title": "Flexibly Scaling Large Language Models Contexts Through Extensible Tokenization",
+    "score": 0.0311,
+    "dense_rank": 1,
+    "bm25_rank": 8
+   },
+   {
+    "n": 4,
+    "chunk_id": "2401.07004#0",
+    "title": "Extending LLMs' Context Window with 100 Samples",
+    "score": 0.03101,
+    "dense_rank": 5,
+    "bm25_rank": 4
+   },
+   {
+    "n": 5,
+    "chunk_id": "2402.11577#0",
+    "title": "Extensible Embedding: A Flexible Multipler For LLM's Context Length",
+    "score": 0.0308,
+    "dense_rank": 3,
+    "bm25_rank": 7
+   }
+  ],
+  "seconds": {
+   "retrieval": 0.02,
+   "generation": 0.67
+  }
+ },
+ {
+  "status": "answered",
+  "answer": "SelfExtend uses grouped attention and neighbor attention [1].",
+  "citations": [
+   {
+    "n": 1,
+    "chunk_id": "2401.01325#0",
+    "title": "LLM Maybe LongLM: Self-Extend LLM Context Window Without Tuning",
+    "url": "https://arxiv.org/abs/2401.01325v3"
+   }
+  ],
+  "attempts": [
+   {
+    "raw": "{\"answer\": \"SelfExtend uses grouped attention and neighbor attention [1].\", \"citations\": [1], \"insufficient_context\": false}",
+    "violations": []
+   }
+  ],
+  "question": "What is SelfExtend and what two kinds of attention does it use?",
+  "retrieval_method": "hybrid",
+  "retrieved": [
+   {
+    "n": 1,
+    "chunk_id": "2401.01325#0",
+    "title": "LLM Maybe LongLM: Self-Extend LLM Context Window Without Tuning",
+    "score": 0.03154,
+    "dense_rank": 6,
+    "bm25_rank": 1
+   },
+   {
+    "n": 2,
+    "chunk_id": "2402.15055#0",
+    "title": "Interpreting Context Look-ups in Transformers: Investigating Attention-MLP Interactions",
+    "score": 0.0276,
+    "dense_rank": 14,
+    "bm25_rank": 11
+   },
+   {
+    "n": 3,
+    "chunk_id": "2401.02009#0",
+    "title": "Self-Contrast: Better Reflection Through Inconsistent Solving Perspectives",
+    "score": 0.01639,
+    "dense_rank": 1,
+    "bm25_rank": null
+   },
+   {
+    "n": 4,
+    "chunk_id": "2402.17762#0",
+    "title": "Massive Activations in Large Language Models",
+    "score": 0.01613,
+    "dense_rank": 2,
+    "bm25_rank": null
+   },
+   {
+    "n": 5,
+    "chunk_id": "2401.12088#0",
+    "title": "Unsupervised Learning of Graph from Recipes",
+    "score": 0.01613,
+    "dense_rank": null,
+    "bm25_rank": 2
+   }
+  ],
+  "seconds": {
+   "retrieval": 0.02,
+   "generation": 0.51
+  }
+ },
+ {
+  "status": "refused",
+  "answer": "The provided abstracts do not contain enough information to answer this question.",
+  "citations": [],
+  "attempts": [
+   {
+    "raw": "{\"answer\": \"insufficient_context\", \"citations\": [], \"insufficient_context\": true}",
+    "violations": []
+   }
+  ],
+  "question": "Who won the 2022 FIFA World Cup?",
+  "retrieval_method": "hybrid",
+  "retrieved": [
+   {
+    "n": 1,
+    "chunk_id": "2402.18385#0",
+    "title": "The First Place Solution of WSDM Cup 2024: Leveraging Large Language Models for Conversational Multi-Doc QA",
+    "score": 0.03048,
+    "dense_rank": 11,
+    "bm25_rank": 1
+   },
+   {
+    "n": 2,
+    "chunk_id": "2401.11817#0",
+    "title": "Hallucination is Inevitable: An Innate Limitation of Large Language Models",
+    "score": 0.02837,
+    "dense_rank": 20,
+    "bm25_rank": 3
+   },
+   {
+    "n": 3,
+    "chunk_id": "2402.10963#0",
+    "title": "GLoRe: When, Where, and How to Improve LLM Reasoning via Global and Local Refinements",
+    "score": 0.01639,
+    "dense_rank": 1,
+    "bm25_rank": null
+   },
+   {
+    "n": 4,
+    "chunk_id": "2402.08756#0",
+    "title": "Learning How To Ask: Cycle-Consistency Refines Prompts in Multimodal Foundation Models",
+    "score": 0.01613,
+    "dense_rank": 2,
+    "bm25_rank": null
+   },
+   {
+    "n": 5,
+    "chunk_id": "2401.14654#0",
+    "title": "A Korean Legal Judgment Prediction Dataset for Insurance Disputes",
+    "score": 0.01613,
+    "dense_rank": null,
+    "bm25_rank": 2
+   }
+  ],
+  "seconds": {
+   "retrieval": 0.02,
+   "generation": 0.92
+  }
+ }
+]
