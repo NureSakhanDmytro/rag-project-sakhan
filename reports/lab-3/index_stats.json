@@ -1,0 +1,13 @@
+{
+ "vectors": 2662,
+ "dimension": 384,
+ "embedding_model": "all-minilm",
+ "store": "Chroma (HNSW)",
+ "hnsw": {
+  "M": 16,
+  "construction_ef": 200,
+  "search_ef": 100
+ },
+ "disk_bytes_chroma": 34448240,
+ "disk_bytes_vectors_npy": 4088960
+}

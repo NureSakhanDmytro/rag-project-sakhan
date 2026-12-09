@@ -1,0 +1,604 @@
+{
+ "n_queries": 20,
+ "embedding_model": "all-minilm",
+ "exact": {
+  "recall@1": 0.95,
+  "recall@5": 1.0,
+  "recall@10": 1.0
+ },
+ "hnsw_default": {
+  "config": {
+   "ef_construction": 200,
+   "ef_search": 100,
+   "max_neighbors": 16
+  },
+  "recall@1": 0.95,
+  "recall@5": 1.0,
+  "recall@10": 1.0
+ },
+ "per_query": [
+  {
+   "query": "How often do large language models invent false legal facts, and does it vary across courts and jurisdictions?",
+   "relevant": [
+    "2401.01301#0"
+   ],
+   "hnsw_top10": [
+    "2401.01301#0",
+    "2402.14268#0",
+    "2402.12147#0",
+    "2402.08467#0",
+    "2402.11782#0",
+    "2402.04335#0",
+    "2401.17897#0",
+    "2401.05300#0",
+    "2402.05904#0",
+    "2402.13116#1"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "Is there a benchmark with human judgments for detecting and correcting fine-grained factual errors in LM outputs?",
+   "relevant": [
+    "2401.06855#0"
+   ],
+   "hnsw_top10": [
+    "2401.06855#0",
+    "2401.02132#1",
+    "2401.07702#0",
+    "2402.12566#0",
+    "2401.12794#0",
+    "2402.10770#0",
+    "2401.16313#0",
+    "2402.13035#0",
+    "2402.13213#0",
+    "2401.05176#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "Which language model supports text generation for more than five hundred African languages?",
+   "relevant": [
+    "2401.01053#0"
+   ],
+   "hnsw_top10": [
+    "2401.01053#0",
+    "2401.16640#0",
+    "2402.18121#0",
+    "2402.12267#0",
+    "2402.06196#0",
+    "2401.13303#0",
+    "2401.18034#0",
+    "2401.14680#0",
+    "2402.08015#0",
+    "2402.01065#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "Why is language identification difficult for texts that mix several languages in one sentence?",
+   "relevant": [
+    "2402.01505#0"
+   ],
+   "hnsw_top10": [
+    "2402.04222#0",
+    "2402.01505#0",
+    "2401.14569#0",
+    "2402.16041#0",
+    "2402.02915#0",
+    "2402.17914#0",
+    "2402.13016#0",
+    "2402.18913#0",
+    "2402.13562#0",
+    "2401.11487#1"
+   ],
+   "rank": 2,
+   "exact_rank": 2
+  },
+  {
+   "query": "Can ChatGPT translate English into American, Australian or British sign language?",
+   "relevant": [
+    "2401.06804#0"
+   ],
+   "hnsw_top10": [
+    "2401.06804#0",
+    "2403.00127#0",
+    "2402.07255#0",
+    "2401.09984#0",
+    "2402.01917#0",
+    "2401.16209#0",
+    "2401.17858#0",
+    "2401.08429#0",
+    "2402.04023#0",
+    "2402.15967#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "How can a watermark be hidden in LLM-generated text using cross-attention without hurting readability?",
+   "relevant": [
+    "2401.06829#0"
+   ],
+   "hnsw_top10": [
+    "2401.06829#0",
+    "2402.14007#0",
+    "2402.16578#0",
+    "2401.13927#0",
+    "2402.12948#0",
+    "2402.05864#0",
+    "2402.13647#0",
+    "2402.11815#0",
+    "2401.12070#0",
+    "2402.09841#1"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "How can speculative decoding be made faster by verifying several draft candidates in batches?",
+   "relevant": [
+    "2401.06706#0"
+   ],
+   "hnsw_top10": [
+    "2401.06706#0",
+    "2402.13720#0",
+    "2401.07851#0",
+    "2402.02082#0",
+    "2402.12374#0",
+    "2402.11131#0",
+    "2402.15758#0",
+    "2402.11809#0",
+    "2402.06925#0",
+    "2401.06761#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "How to generate Chinese classical poems with correct format using a token-free model?",
+   "relevant": [
+    "2401.03512#0"
+   ],
+   "hnsw_top10": [
+    "2401.03512#0",
+    "2401.01078#0",
+    "2401.04952#0",
+    "2402.13145#0",
+    "2401.05707#0",
+    "2401.05707#1",
+    "2402.18223#0",
+    "2401.17922#0",
+    "2402.04601#0",
+    "2401.10286#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "How can knowledge editing work for multi-step reasoning by constraining the decoding process?",
+   "relevant": [
+    "2401.10471#0"
+   ],
+   "hnsw_top10": [
+    "2401.10471#0",
+    "2401.17585#0",
+    "2402.11324#0",
+    "2402.12806#0",
+    "2402.03667#0",
+    "2402.04978#0",
+    "2401.04925#0",
+    "2401.17464#0",
+    "2402.13048#0",
+    "2401.17686#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "Can an LLM handle inputs longer than its training length without fine-tuning, for example with grouped and neighbor attention?",
+   "relevant": [
+    "2401.01325#0"
+   ],
+   "hnsw_top10": [
+    "2401.01325#0",
+    "2402.02244#0",
+    "2402.04617#0",
+    "2401.06951#0",
+    "2401.07004#0",
+    "2402.10685#1",
+    "2402.10685#0",
+    "2402.13753#0",
+    "2401.12200#0",
+    "2401.03129#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "How can a 13B LLM reach GPT-4 level machine translation quality by training on preferences instead of imitating references?",
+   "relevant": [
+    "2401.08417#0"
+   ],
+   "hnsw_top10": [
+    "2401.08417#0",
+    "2401.06568#0",
+    "2402.10699#0",
+    "2401.06468#0",
+    "2402.18747#0",
+    "2401.12097#0",
+    "2402.04636#0",
+    "2402.15061#0",
+    "2402.11436#0",
+    "2402.04609#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "Is there a generative fact-checking system that explains whether Arabic claims are true?",
+   "relevant": [
+    "2401.14067#0"
+   ],
+   "hnsw_top10": [
+    "2401.14067#0",
+    "2402.12147#0",
+    "2401.15498#0",
+    "2402.11073#0",
+    "2402.05904#0",
+    "2401.11969#0",
+    "2401.15312#0",
+    "2402.13025#0",
+    "2402.14690#0",
+    "2401.08026#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "How well do open-source and commercial LLMs correct grammatical errors in English learner essays?",
+   "relevant": [
+    "2401.07702#0"
+   ],
+   "hnsw_top10": [
+    "2401.07702#0",
+    "2402.09696#0",
+    "2402.18101#0",
+    "2402.15930#0",
+    "2401.07518#1",
+    "2402.17613#0",
+    "2402.11420#0",
+    "2402.01676#0",
+    "2401.12794#0",
+    "2402.05129#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "Is there an annotated corpus for simplifying cancer patient education materials to a lower reading level?",
+   "relevant": [
+    "2401.15043#0"
+   ],
+   "hnsw_top10": [
+    "2401.15043#0",
+    "2401.10995#0",
+    "2402.04075#0",
+    "2402.16406#0",
+    "2401.02034#0",
+    "2401.16578#0",
+    "2401.12994#0",
+    "2401.13588#0",
+    "2401.07518#1",
+    "2403.00788#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "How can we tell hallucinations from ordinary errors in automatic speech recognition transcripts?",
+   "relevant": [
+    "2401.01572#0"
+   ],
+   "hnsw_top10": [
+    "2401.01572#0",
+    "2402.08021#0",
+    "2401.03205#0",
+    "2401.06855#0",
+    "2402.03190#0",
+    "2402.01769#0",
+    "2401.08358#0",
+    "2402.15422#0",
+    "2401.06792#0",
+    "2401.01313#1"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "How much does sentiment classification of Maghreb Arabic dialects in Arabizi drop under homograph attacks?",
+   "relevant": [
+    "2402.03171#0"
+   ],
+   "hnsw_top10": [
+    "2402.03171#0",
+    "2402.15313#0",
+    "2401.07847#0",
+    "2401.15777#0",
+    "2402.03177#0",
+    "2402.14867#0",
+    "2401.03677#0",
+    "2402.18424#0",
+    "2401.09244#0",
+    "2401.10535#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "Can asking the model to first analyse the user's intention defend against jailbreak prompts?",
+   "relevant": [
+    "2401.06561#0"
+   ],
+   "hnsw_top10": [
+    "2401.06561#0",
+    "2401.09798#0",
+    "2402.16459#0",
+    "2401.09002#0",
+    "2402.15690#0",
+    "2402.14857#0",
+    "2401.06373#0",
+    "2402.13494#0",
+    "2401.03729#0",
+    "2402.17262#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "Which compact 1.1B open-source model was pretrained on about one trillion tokens?",
+   "relevant": [
+    "2401.02385#0"
+   ],
+   "hnsw_top10": [
+    "2401.02385#0",
+    "2402.14714#0",
+    "2402.16819#0",
+    "2402.00159#0",
+    "2402.01739#0",
+    "2402.17463#0",
+    "2401.17377#0",
+    "2402.10171#0",
+    "2401.13565#0",
+    "2402.01742#1"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "How can sentiment information help generate explanations of sarcasm in multimodal dialogues?",
+   "relevant": [
+    "2402.03658#0",
+    "2402.03658#1"
+   ],
+   "hnsw_top10": [
+    "2402.03658#1",
+    "2402.03658#0",
+    "2402.14428#0",
+    "2401.10653#0",
+    "2401.06659#0",
+    "2402.01759#1",
+    "2402.01759#0",
+    "2402.16194#0",
+    "2402.14154#0",
+    "2401.13298#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  },
+  {
+   "query": "How to close the gap between what retrievers return and what context an LLM prefers in retrieval-augmented generation?",
+   "relevant": [
+    "2401.06954#0"
+   ],
+   "hnsw_top10": [
+    "2401.06954#0",
+    "2402.01733#1",
+    "2401.15884#0",
+    "2402.11457#0",
+    "2401.11911#0",
+    "2402.16457#0",
+    "2402.17497#0",
+    "2402.18150#0",
+    "2401.01313#1",
+    "2401.15391#0"
+   ],
+   "rank": 1,
+   "exact_rank": 1
+  }
+ ],
+ "sweep": [
+  {
+   "M": 4,
+   "ef_search": 10,
+   "recall@1": 0.75,
+   "recall@5": 0.75,
+   "recall@10": 0.75,
+   "top10_overlap_with_exact": 0.645,
+   "ms_per_query": 0.9
+  },
+  {
+   "M": 4,
+   "ef_search": 20,
+   "recall@1": 0.75,
+   "recall@5": 0.8,
+   "recall@10": 0.8,
+   "top10_overlap_with_exact": 0.765,
+   "ms_per_query": 0.95
+  },
+  {
+   "M": 4,
+   "ef_search": 50,
+   "recall@1": 0.9,
+   "recall@5": 0.95,
+   "recall@10": 0.95,
+   "top10_overlap_with_exact": 0.92,
+   "ms_per_query": 0.85
+  },
+  {
+   "M": 4,
+   "ef_search": 100,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 0.975,
+   "ms_per_query": 0.85
+  },
+  {
+   "M": 4,
+   "ef_search": 200,
+   "recall@1": 0.9,
+   "recall@5": 0.95,
+   "recall@10": 0.95,
+   "top10_overlap_with_exact": 0.965,
+   "ms_per_query": 0.95
+  },
+  {
+   "M": 8,
+   "ef_search": 10,
+   "recall@1": 0.9,
+   "recall@5": 0.9,
+   "recall@10": 0.9,
+   "top10_overlap_with_exact": 0.8,
+   "ms_per_query": 0.85
+  },
+  {
+   "M": 8,
+   "ef_search": 20,
+   "recall@1": 0.95,
+   "recall@5": 0.95,
+   "recall@10": 0.95,
+   "top10_overlap_with_exact": 0.92,
+   "ms_per_query": 0.85
+  },
+  {
+   "M": 8,
+   "ef_search": 50,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 0.985,
+   "ms_per_query": 0.9
+  },
+  {
+   "M": 8,
+   "ef_search": 100,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 0.99,
+   "ms_per_query": 0.95
+  },
+  {
+   "M": 8,
+   "ef_search": 200,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 1.0,
+   "ms_per_query": 1.0
+  },
+  {
+   "M": 16,
+   "ef_search": 10,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 0.91,
+   "ms_per_query": 0.85
+  },
+  {
+   "M": 16,
+   "ef_search": 20,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 0.96,
+   "ms_per_query": 0.85
+  },
+  {
+   "M": 16,
+   "ef_search": 50,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 0.99,
+   "ms_per_query": 0.9
+  },
+  {
+   "M": 16,
+   "ef_search": 100,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 1.0,
+   "ms_per_query": 0.95
+  },
+  {
+   "M": 16,
+   "ef_search": 200,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 1.0,
+   "ms_per_query": 1.0
+  },
+  {
+   "M": 32,
+   "ef_search": 10,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 0.915,
+   "ms_per_query": 0.85
+  },
+  {
+   "M": 32,
+   "ef_search": 20,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 0.955,
+   "ms_per_query": 0.9
+  },
+  {
+   "M": 32,
+   "ef_search": 50,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 0.99,
+   "ms_per_query": 1.0
+  },
+  {
+   "M": 32,
+   "ef_search": 100,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 1.0,
+   "ms_per_query": 1.0
+  },
+  {
+   "M": 32,
+   "ef_search": 200,
+   "recall@1": 0.95,
+   "recall@5": 1.0,
+   "recall@10": 1.0,
+   "top10_overlap_with_exact": 1.0,
+   "ms_per_query": 1.05
+  }
+ ]
+}
