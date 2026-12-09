@@ -1,0 +1,25 @@
+flowchart TB
+  subgraph Ingest["Пайплайн прийому даних (офлайн)"]
+    direction LR
+    A[arXiv API<br/>cs.CL, 2024] --> B[fetch_arxiv.py]
+    B --> C[clean.py<br/>UTF-8, HTML, фільтр]
+    C --> D[chunk.py<br/>200 слів, перекриття 30]
+    D --> E[(chunks.jsonl)]
+  end
+  subgraph Index["Індексування"]
+    direction LR
+    E --> F[Ембединги<br/>all-MiniLM-L6-v2<br/>Ollama]
+    F --> G[(Векторний індекс<br/>Chroma HNSW)]
+    E --> H[(BM25-індекс<br/>rank_bm25)]
+  end
+  subgraph Online["Обробка запиту (онлайн)"]
+    direction LR
+    U[Користувач<br/>CLI] -->|запит| R[Ретривер<br/>dense + BM25 → RRF]
+    G --> R
+    H --> R
+    R -->|top-5 чанків| P[Промпт<br/>з нумерованим контекстом]
+    P --> L[Модель генерації<br/>qwen2.5:3b, Ollama]
+    L --> V[Валідатор<br/>контракт цитат]
+    V -->|відповідь + джерела| U
+    V -.->|1 повторна спроба| L
+  end

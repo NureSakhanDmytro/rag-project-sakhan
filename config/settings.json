@@ -1,0 +1,45 @@
+{
+  "corpus": {
+    "source": "arXiv API (export.arxiv.org/api/query)",
+    "query": "cat:cs.CL AND submittedDate:[202401010000 TO 202402292359]",
+    "primary_category": "cs.CL",
+    "max_documents": 3000,
+    "raw_path": "data/raw/arxiv_cscl_2024.jsonl",
+    "clean_path": "data/clean/documents.jsonl",
+    "chunks_path": "data/chunks/chunks.jsonl",
+    "min_chars": 100
+  },
+  "chunking": {
+    "unit": "words",
+    "chunk_size": 200,
+    "overlap": 30
+  },
+  "embedding": {
+    "provider": "ollama",
+    "model": "all-minilm",
+    "dimension": 384,
+    "batch_size": 64
+  },
+  "index": {
+    "store": "chroma",
+    "path": "index/chroma",
+    "collection": "cscl_chunks",
+    "space": "cosine",
+    "hnsw_m": 16,
+    "hnsw_construction_ef": 200,
+    "hnsw_search_ef": 100
+  },
+  "retrieval": {
+    "top_k": 5,
+    "candidates": 20,
+    "rrf_k": 60
+  },
+  "generation": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "temperature": 0.0,
+    "num_ctx": 8192,
+    "max_tokens": 700,
+    "context_chunks": 5
+  }
+}

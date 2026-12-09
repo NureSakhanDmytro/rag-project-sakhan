@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+/index/
+/data/raw/
+run.flag
+log.txt
+*.docx
